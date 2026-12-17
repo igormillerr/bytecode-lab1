@@ -1,0 +1,122 @@
+{
+  "inputFile" : "src/main/resources/sample.jar",
+  "structure" : {
+    "classCount" : 8,
+    "maxDepth" : 1,
+    "averageDepth" : 0.625,
+    "averageFields" : 0.875
+  },
+  "averageOverriddenMethods" : 0.75,
+  "abc" : {
+    "a" : 6,
+    "b" : 35,
+    "c" : 7,
+    "value" : 36.193922141707716
+  },
+  "classes" : [ {
+    "name" : "AKt",
+    "inheritanceDepth" : 0,
+    "fieldCount" : 0,
+    "overriddenMethodCount" : 0,
+    "abc" : {
+      "a" : 6,
+      "b" : 20,
+      "c" : 7,
+      "value" : 22.022715545545243
+    }
+  }, {
+    "name" : "P1",
+    "inheritanceDepth" : 1,
+    "fieldCount" : 1,
+    "overriddenMethodCount" : 1,
+    "abc" : {
+      "a" : 0,
+      "b" : 3,
+      "c" : 0,
+      "value" : 3.0
+    }
+  }, {
+    "name" : "P2",
+    "inheritanceDepth" : 1,
+    "fieldCount" : 1,
+    "overriddenMethodCount" : 1,
+    "abc" : {
+      "a" : 0,
+      "b" : 3,
+      "c" : 0,
+      "value" : 3.0
+    }
+  }, {
+    "name" : "P3",
+    "inheritanceDepth" : 1,
+    "fieldCount" : 1,
+    "overriddenMethodCount" : 1,
+    "abc" : {
+      "a" : 0,
+      "b" : 3,
+      "c" : 0,
+      "value" : 3.0
+    }
+  }, {
+    "name" : "P4",
+    "inheritanceDepth" : 1,
+    "fieldCount" : 1,
+    "overriddenMethodCount" : 1,
+    "abc" : {
+      "a" : 0,
+      "b" : 3,
+      "c" : 0,
+      "value" : 3.0
+    }
+  }, {
+    "name" : "Point",
+    "inheritanceDepth" : 1,
+    "fieldCount" : 1,
+    "overriddenMethodCount" : 1,
+    "abc" : {
+      "a" : 0,
+      "b" : 1,
+      "c" : 0,
+      "value" : 1.0
+    }
+  }, {
+    "name" : "X",
+    "inheritanceDepth" : 0,
+    "fieldCount" : 1,
+    "overriddenMethodCount" : 0,
+    "abc" : {
+      "a" : 0,
+      "b" : 1,
+      "c" : 0,
+      "value" : 1.0
+    }
+  }, {
+    "name" : "YImpl",
+    "inheritanceDepth" : 0,
+    "fieldCount" : 1,
+    "overriddenMethodCount" : 1,
+    "abc" : {
+      "a" : 0,
+      "b" : 1,
+      "c" : 0,
+      "value" : 1.0
+    }
+  } ],
+  "interfaces" : [ {
+    "name" : "Abstract",
+    "abc" : {
+      "a" : 0,
+      "b" : 0,
+      "c" : 0,
+      "value" : 0.0
+    }
+  }, {
+    "name" : "Y",
+    "abc" : {
+      "a" : 0,
+      "b" : 0,
+      "c" : 0,
+      "value" : 0.0
+    }
+  } ]
+}

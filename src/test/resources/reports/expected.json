@@ -1,0 +1,38 @@
+{
+  "inputFile": "test-input.jar",
+  "structure": {
+    "classCount": 2,
+    "maxDepth": 1,
+    "averageDepth": 0.5,
+    "averageFields": 1.5
+  },
+  "averageOverriddenMethods": 0.5,
+  "abc": {
+    "a": 3,
+    "b": 4,
+    "c": 12,
+    "value": 13.0
+  },
+  "classes": [
+    {
+      "name": "A",
+      "inheritanceDepth": 0,
+      "fieldCount": 1,
+      "overriddenMethodCount": 0,
+      "abc": {"a": 3, "b": 0, "c": 0, "value": 3.0}
+    },
+    {
+      "name": "B",
+      "inheritanceDepth": 1,
+      "fieldCount": 2,
+      "overriddenMethodCount": 1,
+      "abc": {"a": 0, "b": 4, "c": 0, "value": 4.0}
+    }
+  ],
+  "interfaces": [
+    {
+      "name": "Contract",
+      "abc": {"a": 0, "b": 0, "c": 12, "value": 12.0}
+    }
+  ]
+}
